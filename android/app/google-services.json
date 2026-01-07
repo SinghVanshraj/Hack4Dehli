@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "487307521162",
+    "project_id": "hack4delhi-16ba8",
+    "storage_bucket": "hack4delhi-16ba8.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:487307521162:android:655037d8441c6423a99173",
+        "android_client_info": {
+          "package_name": "com.example.hack4delhi"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC14-b5OT7Zv6w1aF1fxTUDYn8ie3VLW-s"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
